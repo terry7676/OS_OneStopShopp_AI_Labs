@@ -22,6 +22,34 @@ Every project represents practical experience gained through continuous experime
 
 ---
 
+## AI Portfolio: Evaluation & Annotation
+
+**Portfolio target:** November 22, 2026 at 9:00 PM Central (America/Chicago).
+
+### About Me
+
+*Bio placeholder: a factual, reviewed 100-word professional bio including my Turing and Handshake experience will be added here.*
+
+### Multimodal Evaluation
+
+**Status: Planned**
+
+Three synthetic multimodal prompt/output pairs, scored with an evaluation rubric and a concise, evidence-based critique.
+
+### Image Annotation
+
+**Status: Planned**
+
+One public-domain, properly licensed, or synthetic image or clip with 15 exported boxes or tags, plus annotation quality checks and edge-case notes.
+
+### App Demo
+
+**Status: Planned**
+
+A minimal annotation-format checker with valid and invalid examples, usage instructions, and a shareable demo link.
+
+---
+
 # 🧠 Areas of Focus
 
 - Artificial Intelligence
